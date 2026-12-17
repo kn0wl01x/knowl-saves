@@ -1,0 +1,15 @@
+# Base de datos personal (progreso, estadísticas, ajustes e Inbox)
+.knowl.db
+.knowl.db-wal
+.knowl.db-shm
+.knowl.db-journal
+
+# Caché local (audios TTS y gráficos renderizados)
+.cache/
+
+# Papelera temporal de notas borradas
+**/.trash/
+
+# Fuentes pesadas de .gen/ (ya viven en NotebookLM); conservar Discover.md
+**/.gen/*
+!**/.gen/Discover.md

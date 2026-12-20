@@ -7,6 +7,10 @@
 # Caché local (audios TTS y gráficos renderizados)
 .cache/
 
+# Espacios remotos de otros usuarios (solo lectura) y carpetas auxiliares locales
+.remotes/
+.inbox/
+
 # Papelera temporal de notas borradas
 **/.trash/
 
